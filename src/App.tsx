@@ -24,7 +24,13 @@ interface Experience {
 
 const EXPERIENCES: Experience[] = [
   {
-    id: 8, company: 'Shopify', title: 'Software Engineer Intern', date: 'Sep. 2026 - Dec. 2026', logo: '/images/shopify.png',
+    id: 10, company: 'Zip', title: 'Software Engineer Intern', date: 'Jan. 2027 - Apr. 2027', logo: '/images/zip.png',
+    bullets: [
+      'Incoming W27',
+    ],
+  },
+  {
+    id: 8, company: 'Shopify', title: 'Machine Learning Engineer Intern', date: 'Sep. 2026 - Dec. 2026', logo: '/images/shopify.png',
     bullets: [
       'Search Foundation Models Team',
       'Improved offline search relevance by up to 4.3% by post-training a 2.6B-parameter retrieval model with GRPO.',
@@ -39,7 +45,7 @@ const EXPERIENCES: Experience[] = [
     ],
   },
   {
-    id: 1, company: 'Shopify', title: 'Software Engineer Intern', date: 'May 2026 - Aug. 2026', logo: '/images/shopify.png',
+    id: 1, company: 'Shopify', title: 'Machine Learning Engineer Intern', date: 'May 2026 - Aug. 2026', logo: '/images/shopify.png',
     bullets: [
       'Search Relevance Team',
       'Spearheaded DSL standardization and metric logging tooling in Java and Ruby on Rails, with changes adopted as team-wide conventions by 30+ engineers across the search relevance infrastructure.',
@@ -177,7 +183,7 @@ function App() {
         </nav>
         <div className="bio">
           <p>Hi! I'm a Computer Science and Machine Learning student at the University of Toronto graduating in December 2027. I love to build ML/AI systems that scale.</p>
-          <p>This fall, I'm a Software Engineer Intern on Shopify's Search Foundation Models team, improving distributed training and running post-training experiments on retrieval models with reinforcement learning. I also spent the summer on the Search Relevance team improving ranking. I’m really interested in LLM fine-tuning, ML infrastructure, inference optimization, backend systems, and of course, shipping things that help people!</p>
+          <p>This winter, I'll be a Software Engineer Intern at Zip. This past fall, I was a Machine Learning Engineer Intern on Shopify's Search Foundation Models team, where I improved distributed training and ran post-training experiments on retrieval models with reinforcement learning. I also spent the summer on the Search Relevance team improving ranking. I’m really interested in LLM fine-tuning, ML infrastructure, inference optimization, backend systems, and of course, shipping things that help people!</p>
           <p>Outside of building, I love dogs, sushi, playing badminton, and going to concerts. I also love travelling, having been to Japan twice!</p>
         </div>
       </header>
