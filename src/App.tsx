@@ -126,6 +126,11 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
+    title: 'Chain LLM',
+    desc: 'C++ pipelining engine and desktop app for running LLMs across everyday laptops, with up to 3× faster time to first token',
+    link: 'https://github.com/joshuacris/chain-llm',
+  },
+  {
     title: 'Real-Time Network Intrusion Detection',
     desc: 'C++ / Kafka streaming pipeline scoring 90K network flows/sec with an XGBoost detector served via ONNX Runtime',
     link: 'https://github.com/joshuacris/realtime-intrusion-detection',
